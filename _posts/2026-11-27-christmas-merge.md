@@ -2,6 +2,7 @@
 title: "Christmas Merge: a free Christmas merge game you can play in your browser"
 description: "Christmas Merge is a free Christmas merge game: drop festive ornaments, merge matching pairs and climb from a snowflake to Santa. Daily challenge, leaderboard, no download."
 date: 2026-11-27 15:00:00 +0800
+last_modified_at: 2026-12-05 20:48:00 +0800
 categories: [产品记录]
 tags: [christmas merge game, merge game, christmas games, browser games, Christmas Merge]
 lang: en
@@ -48,6 +49,20 @@ _On desktop, the leaderboard sits right next to the game_
 - Check the **Next** ornament before you drop, so the current one doesn't block its partner.
 - Small pieces are slippery. Use them to fill gaps instead of stacking them on top.
 - Leave matching pairs close together. One merge can set off a whole chain.
+
+## More free games & holiday tools on the site
+
+Since launch, Christmas Merge has grown into a cozy collection of **16 free browser games and holiday tools** — all instant to play on phone or desktop with no download, no sign-up, and a one-click **Festive / Classic** theme switch in the top bar:
+
+- **[Memory Match Online](https://christmasmerge.com/memory-match/):** Smooth 3D card-flip matching with 4 switchable decks (Christmas ornaments, Animals, Winter, Classic), combo streaks, a Quick Peek option, and a **2-Player Pass & Play** mode.
+- **[Tango Puzzle Unlimited](https://christmasmerge.com/tango-unlimited/):** Unlimited 6×6 and 8×8 sun-and-moon logic grids with live rule checks, daily speed leaderboards, and explainable Smart Hints.
+- **[Zip Unlimited](https://christmasmerge.com/zip-unlimited/):** One-stroke path puzzle with golden wall obstacles across 5×5, 6×6, and 7×7 boards.
+- **[Word Ladder](https://christmasmerge.com/word-ladder/):** Bridge two words one letter at a time in Daily and Unlimited modes, competing against the shortest possible Par.
+- **[Block Blast](https://christmasmerge.com/block-blast/) & [Arrow Puzzle](https://christmasmerge.com/arrow-puzzle/):** Relaxing jewel block clearing with combo streaks, plus a directional tile unblock puzzle.
+- **[Secret Santa Generator (No Email)](https://christmasmerge.com/secret-santa-generator/):** Draw names privately without collecting email addresses — includes exclusion rules, optional gift wishlists, and wax-seal reveal links you can drop straight into WhatsApp or Slack.
+- **[Christmas Word Search + Printable PDF](https://christmasmerge.com/christmas-word-search/):** Play online with smooth highlight pills, or enter your own custom word list to print a clean, ad-free PDF worksheet for classrooms and family parties.
+
+You'll also find classic holiday favorites like [Christmas Solitaire](https://christmasmerge.com/christmas-solitaire/), [Christmas Connections](https://christmasmerge.com/christmas-connections/) (now with a custom puzzle creator to challenge friends), [Christmas Wordle](https://christmasmerge.com/christmas-wordle/), [Santa Run](https://christmasmerge.com/santa-run/), [Christmas Match 3](https://christmasmerge.com/christmas-match-3/), [Christmas Hangman](https://christmasmerge.com/christmas-hangman/), and [Christmas 2048](https://christmasmerge.com/christmas-2048/) — available in English, Spanish, French, German, and Portuguese.
 
 ## FAQ
 

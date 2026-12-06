@@ -2,6 +2,7 @@
 title: "Christmas Merge：打开浏览器就能玩的免费圣诞合成游戏"
 description: "Christmas Merge 是一款免费的圣诞合成小游戏：掉落圣诞装饰，两个相同的碰到就合成，从雪花一路合到圣诞老人。每日挑战、排行榜，无需下载。"
 date: 2026-11-27 15:00:00 +0800
+last_modified_at: 2026-12-05 20:48:00 +0800
 categories: [产品记录]
 tags: [圣诞游戏, 合成游戏, 网页游戏, 小游戏, Christmas Merge]
 lang: zh-CN
@@ -48,6 +49,20 @@ _电脑上排行榜就在游戏旁边_
 - 掉落前看一眼**下一个**是什么，别让现在这个挡住它的搭档。
 - 小装饰很滑，拿来填缝，别往顶上堆。
 - 相同的装饰尽量挨着放，一次合成可能引发一整串连锁。
+
+## 站内新增的 15 款免费小游戏与节日工具
+
+上线后，Christmas Merge 已经扩展成了一个包含 **16 款免费网页小游戏与节日工具** 的合集，全部免下载、免注册、手机电脑开屏即玩，顶栏还支持一键切换 **圣诞喜庆 / 经典常青** 两种主题：
+
+- **[Memory Match（3D 记忆翻牌）](https://christmasmerge.com/memory-match/)**：真 3D 翻牌动效，内置圣诞饰品、动物、冬日、经典 4 套卡组，支持连击加分、开局快速闪看，还有非常适合亲子和朋友的 **双人同屏对战模式**。
+- **[Tango Unlimited（太阳月亮逻辑谜题）](https://christmasmerge.com/tango-unlimited/)**：每日挑战 + 无限 6×6 / 8×8 棋盘，带实时冲突提示、能讲清楚推理依据的智能提示，以及全球每日竞速榜。
+- **[Zip Unlimited（一笔画连线）](https://christmasmerge.com/zip-unlimited/)**：带金色墙壁障碍的一笔画逻辑谜题，支持 5×5 / 6×6 / 7×7 多种难度。
+- **[Word Ladder（字母阶梯）](https://christmasmerge.com/word-ladder/)**：每次只改一个字母把起点词变成目标词，支持最优步数对比与实时提示。
+- **[Block Blast](https://christmasmerge.com/block-blast/) 与 [Arrow Puzzle](https://christmasmerge.com/arrow-puzzle/)**：解压的 8×8 宝石方块连消，以及方向箭头解锁小游戏。
+- **[Secret Santa 免邮箱抽签器](https://christmasmerge.com/secret-santa-generator/)**：不用收集任何人的邮箱，支持设置排除规则（比如情侣不互抽）和礼物愿望提示，一键生成加密火漆印链接直接发到微信、WhatsApp 或群聊。
+- **[圣诞寻词游戏 + 可打印 PDF](https://christmasmerge.com/christmas-word-search/)**：既可以在线划词，也可以输入自定义词单，一键打印成干净无广告的 PDF 纸质活动页。
+
+另外站内还有 [圣诞纸牌接龙](https://christmasmerge.com/christmas-solitaire/)、[圣诞 Connections](https://christmasmerge.com/christmas-connections/)（支持自建题库发链接考朋友）、[圣诞 Wordle](https://christmasmerge.com/christmas-wordle/)、[Santa Run](https://christmasmerge.com/santa-run/)、[圣诞三消](https://christmasmerge.com/christmas-match-3/)、[猜词救雪人](https://christmasmerge.com/christmas-hangman/) 和 [圣诞 2048](https://christmasmerge.com/christmas-2048/)，并支持英、西、法、德、葡 5 种语言。
 
 ## 常见问题
 
