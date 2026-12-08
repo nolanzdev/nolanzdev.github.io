@@ -15,9 +15,6 @@ Earlier I shared how [Trazia.art](https://trazia.art) turns personal photos into
 
 Every browser generator renders locally with instant preview, supports both US Letter and A4 paper sizes, and runs with zero recurring subscriptions.
 
-![Trazia.art Printable Reward Chart Maker with watercolor dinosaur border and live preview](/assets/img/posts/trazia-studio/reward-chart-studio.jpg)
-_The new Worksheets Studio: live full-color watercolor borders, custom habits, and instant print preview_
-
 ## 1. Kids & Classroom Worksheets Studio
 
 Inside the [Printable Worksheets Hub](https://trazia.art/worksheets), parents, homeschoolers, and teachers can type in their own word lists or rosters and export clean PDFs in seconds, complete with 8 full-color watercolor borders and kawaii stickers:

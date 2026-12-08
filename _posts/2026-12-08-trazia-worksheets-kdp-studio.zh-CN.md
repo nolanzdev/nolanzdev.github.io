@@ -15,9 +15,6 @@ image:
 
 所有浏览器工具都在本地实时渲染预览，支持 A4 和 US Letter 打印尺寸，没有月费或年费订阅。
 
-![Trazia.art 可打印习惯奖励表生成器界面，带恐龙水彩边框与实时预览](/assets/img/posts/trazia-studio/reward-chart-studio.jpg)
-_新版 Worksheets Studio：左侧调参数，右侧实时预览全彩水彩边框与可打印布局_
-
 ## 1. 儿童与课堂可打印练习册工作室
 
 在 [可打印练习册中心](https://trazia.art/worksheets) 里，家长、家庭教育者和老师可以直接在线输入内容，几秒钟生成排版整洁的彩色或黑白 PDF，支持 8 套全彩水彩主题边框与可爱贴纸：
